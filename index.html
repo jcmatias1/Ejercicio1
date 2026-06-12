@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario con JavaScript</title>
+    <link rel="stylesheet" href="CSS/styles.css">
+</head>
+<body>
+
+    <main class="contenedor">
+
+        <section class="formulario-box">
+            <h1>Registro de estudiante</h1>
+            <p>Ingrese los datos solicitados.</p>
+
+            <form id="formRegistro">
+
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" placeholder="Ingrese solo letras">
+
+                <label for="edad">Edad</label>
+                <input type="text" id="edad" placeholder="Ingrese solo números">
+
+                <label for="curso">Curso</label>
+                <input type="text" id="curso" placeholder="Ejemplo: JavaScript">
+
+                <button type="submit">Guardar datos</button>
+
+            </form>
+
+            <p id="mensaje"></p>
+        </section>
+
+        <section class="resultado-box">
+            <h2>Datos capturados</h2>
+
+            <div id="resultado">
+                <p>No hay datos registrados.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="JS/script.js"></script>
+</body>
+</html>

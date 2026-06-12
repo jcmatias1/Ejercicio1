@@ -1,0 +1,91 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #111827;
+}
+
+.contenedor{
+    width: min(1000px, calc(100% - 32px));
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+.formulario-box,
+.resultado-box{
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    border: 1px solid #dbe3ef;
+}
+
+h1, h2{
+    margin-top: 0;
+}
+
+form{
+    display: grid;
+    gap: 12px;
+}
+
+label{
+    font-weight: bold;
+}
+
+input{
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+input:focus{
+    outline: none;
+    border-color: #2563eb;
+}
+
+button{
+    margin-top: 10px;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: #2563eb;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover{
+    background: #1e40af;
+}
+
+#mensaje{
+    font-weight: bold;
+}
+
+.error{
+    color: #dc2626;
+}
+
+.correcto{
+    color: #15803d;
+}
+
+.dato{
+    background: #f8fafc;
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+@media(max-width: 700px){
+    .contenedor{
+        grid-template-columns: 1fr;
+    }
+}
